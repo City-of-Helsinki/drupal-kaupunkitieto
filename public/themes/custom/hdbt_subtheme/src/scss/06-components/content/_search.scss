@@ -5,7 +5,7 @@
   }
 }
 
-.views-element-container {
+:not(.article-series) > .views-element-container {
   clear: both;
   padding-top: $spacing;
 
