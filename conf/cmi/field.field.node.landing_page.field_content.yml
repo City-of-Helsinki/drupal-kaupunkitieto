@@ -49,10 +49,10 @@ settings:
       number_highlights: number_highlights
       curated_event_list: curated_event_list
       hearings: hearings
+      article_series: article_series
       infograph: infograph
       embed: embed
       content_liftup: content_liftup
-      article_series: article_series
     negate: 0
     target_bundles_drag_drop:
       article_series:
