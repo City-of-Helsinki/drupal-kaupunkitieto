@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.storage.node.field_content
     - node.type.landing_page
+    - paragraphs.paragraphs_type.article_series
     - paragraphs.paragraphs_type.banner
     - paragraphs.paragraphs_type.columns
     - paragraphs.paragraphs_type.content_cards
@@ -48,11 +49,15 @@ settings:
       number_highlights: number_highlights
       curated_event_list: curated_event_list
       hearings: hearings
+      article_series: article_series
       infograph: infograph
       embed: embed
       content_liftup: content_liftup
     negate: 0
     target_bundles_drag_drop:
+      article_series:
+        weight: 18
+        enabled: true
       banner:
         weight: 2
         enabled: true
