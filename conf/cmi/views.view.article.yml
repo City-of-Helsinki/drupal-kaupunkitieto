@@ -822,32 +822,6 @@ display:
         - 'config:field.storage.node.field_keywords'
         - 'config:field.storage.node.field_lead'
         - 'config:field.storage.node.field_liftup_image'
-  recent:
-    id: recent
-    display_title: Recent
-    display_plugin: block
-    position: 1
-    display_options:
-      display_description: ''
-      display_extenders:
-        metatag_display_extender:
-          metatags: {  }
-          tokenize: false
-      block_description: 'Recent articles'
-    cache_metadata:
-      max-age: -1
-      contexts:
-        - 'languages:language_content'
-        - 'languages:language_interface'
-        - url
-        - url.query_args
-        - 'user.node_grants:view'
-        - user.permissions
-      tags:
-        - 'config:field.storage.node.field_author'
-        - 'config:field.storage.node.field_keywords'
-        - 'config:field.storage.node.field_lead'
-        - 'config:field.storage.node.field_liftup_image'
   article_series:
     id: article_series
     display_title: 'Article series'
@@ -893,8 +867,8 @@ display:
       defaults:
         arguments: false
         header: false
-      header: {  }
       display_description: ''
+      header: {  }
       display_extenders:
         metatag_display_extender:
           metatags: {  }
@@ -911,6 +885,32 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.field_article_series'
+        - 'config:field.storage.node.field_author'
+        - 'config:field.storage.node.field_keywords'
+        - 'config:field.storage.node.field_lead'
+        - 'config:field.storage.node.field_liftup_image'
+  recent:
+    id: recent
+    display_title: Recent
+    display_plugin: block
+    position: 1
+    display_options:
+      display_description: ''
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+      block_description: 'Recent articles'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - url.query_args
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
         - 'config:field.storage.node.field_author'
         - 'config:field.storage.node.field_keywords'
         - 'config:field.storage.node.field_lead'
