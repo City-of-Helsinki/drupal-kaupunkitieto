@@ -91,6 +91,16 @@
     }
   }
 
+  .views-field-field-liftup-image {
+    // Reserve the 3:2 image space for results without an image in
+    // multi-column layouts, so the titles stay aligned.
+    &:not(:has(img)) {
+      @include breakpoint($breakpoint-m) {
+        aspect-ratio: 3 / 2;
+      }
+    }
+  }
+
   .views-field-title {
     margin-top: $spacing;
 
