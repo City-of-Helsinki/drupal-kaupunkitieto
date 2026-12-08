@@ -22,7 +22,7 @@ dependencies:
     - publication_date
     - scheduler
 _core:
-  default_config_hash: AQne4SDWIRl9HSyhJY9lBXfjzJhI_hq9nOGEahNz-1U
+  default_config_hash: WK9-OAEFq_c1N0BKQyAAN8TsTOW7N-417i8fm3amtPM
 id: node.page.default
 targetEntityType: node
 bundle: page
@@ -88,6 +88,13 @@ content:
         add_above: '0'
         collapse_edit_all: '0'
         duplicate: '0'
+    third_party_settings: {  }
+  field_hide_updated_date:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
     third_party_settings: {  }
   field_lead_in:
     type: textarea_character_counter
