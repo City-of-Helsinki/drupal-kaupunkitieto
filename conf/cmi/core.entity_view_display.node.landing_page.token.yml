@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.landing_page.field_content
     - field.field.node.landing_page.field_has_hero
     - field.field.node.landing_page.field_hero
+    - field.field.node.landing_page.field_hide_updated_date
     - field.field.node.landing_page.field_is_category
     - field.field.node.landing_page.field_keywords
     - field.field.node.landing_page.field_liftup_image
@@ -65,6 +66,7 @@ content:
 hidden:
   changed_at: true
   field_has_hero: true
+  field_hide_updated_date: true
   field_is_category: true
   field_keywords: true
   field_liftup_image: true

@@ -21,7 +21,7 @@ dependencies:
     - publication_date
     - scheduler
 _core:
-  default_config_hash: toCt5Nw1UzFFFR3oZf7s_L5Oll3qiUCvinBYTsausRw
+  default_config_hash: BfuC3bNnxGdOdIoQjpz7IA1Uw93RGqcuziIM7iKkR6s
 id: node.landing_page.default
 targetEntityType: node
 bundle: landing_page
@@ -87,6 +87,13 @@ content:
         add_above: '0'
         collapse_edit_all: '0'
         duplicate: '0'
+    third_party_settings: {  }
+  field_hide_updated_date:
+    type: boolean_checkbox
+    weight: 8
+    region: content
+    settings:
+      display_label: true
     third_party_settings: {  }
   field_is_category:
     type: boolean_checkbox
