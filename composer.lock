@@ -4667,16 +4667,16 @@
         },
         {
             "name": "drupal/hdbt",
-            "version": "6.23.11",
+            "version": "6.23.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/City-of-Helsinki/drupal-hdbt.git",
-                "reference": "dea119216bc84e4870bcd0347c3574bdd48cb154"
+                "reference": "ba6e430148e76dc5405109b84505b3895978f381"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt/zipball/dea119216bc84e4870bcd0347c3574bdd48cb154",
-                "reference": "dea119216bc84e4870bcd0347c3574bdd48cb154",
+                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt/zipball/ba6e430148e76dc5405109b84505b3895978f381",
+                "reference": "ba6e430148e76dc5405109b84505b3895978f381",
                 "shasum": ""
             },
             "require": {
@@ -4695,11 +4695,11 @@
                 "Drupal"
             ],
             "support": {
-                "source": "https://github.com/City-of-Helsinki/drupal-hdbt/tree/6.23.11",
+                "source": "https://github.com/City-of-Helsinki/drupal-hdbt/tree/6.23.12",
                 "issues": "https://github.com/City-of-Helsinki/drupal-hdbt/issues"
             },
-            "time": "2026-12-07T12:56:54+00:00",
-            "published-time": "2026-12-07T13:27:05+00:00"
+            "time": "2026-12-08T13:15:24+00:00",
+            "published-time": "2026-12-08T13:16:00+00:00"
         },
         {
             "name": "drupal/hdbt_admin",
