@@ -17,12 +17,20 @@ dependencies:
     - metatag
     - user
 _core:
-  default_config_hash: '-3nrGpFj2UjEtxeOaUkHAayjdX0IK1zP1joIg9Da5lg'
+  default_config_hash: YCygP5euoHmMNPp5rIW4wAfCFkyJ1uJ3p6GfcuEqsQk
 id: node.landing_page.default
 targetEntityType: node
 bundle: landing_page
 mode: default
 content:
+  field_author:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 4
+    region: content
   field_content:
     type: entity_reference_revisions_entity_view
     label: hidden
@@ -44,17 +52,11 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-  field_author:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings: {  }
-    weight: 4
-    region: content
 hidden:
+  changed_at: true
   field_has_hero: true
   field_hero: true
+  field_hide_updated_date: true
   field_is_category: true
   field_keywords: true
   field_liftup_image: true

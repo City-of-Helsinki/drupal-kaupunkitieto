@@ -22,7 +22,7 @@ dependencies:
     - publication_date
     - scheduler
 _core:
-  default_config_hash: AQne4SDWIRl9HSyhJY9lBXfjzJhI_hq9nOGEahNz-1U
+  default_config_hash: WK9-OAEFq_c1N0BKQyAAN8TsTOW7N-417i8fm3amtPM
 id: node.page.default
 targetEntityType: node
 bundle: page
@@ -33,6 +33,16 @@ content:
     weight: 7
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_author:
+    type: entity_reference_autocomplete
+    weight: 52
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_content:
     type: paragraphs
@@ -79,6 +89,13 @@ content:
         collapse_edit_all: '0'
         duplicate: '0'
     third_party_settings: {  }
+  field_hide_updated_date:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
   field_lead_in:
     type: textarea_character_counter
     weight: 13
@@ -122,6 +139,14 @@ content:
     settings:
       sidebar: false
       use_details: true
+    third_party_settings: {  }
+  field_search_result_text:
+    type: string_textarea
+    weight: 53
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
     third_party_settings: {  }
   hide_sidebar_navigation:
     type: boolean_checkbox
@@ -221,23 +246,5 @@ content:
     weight: 19
     region: content
     settings: {  }
-    third_party_settings: {  }
-  field_author:
-    type: entity_reference_autocomplete
-    weight: 52
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
-  field_search_result_text:
-    type: string_textarea
-    weight: 53
-    region: content
-    settings:
-      rows: 5
-      placeholder: ''
     third_party_settings: {  }
 hidden: {  }
