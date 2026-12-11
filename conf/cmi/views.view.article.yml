@@ -3,7 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_article_series
     - field.storage.node.field_author
     - field.storage.node.field_keywords
     - field.storage.node.field_lead
@@ -884,7 +883,6 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
-        - 'config:field.storage.node.field_article_series'
         - 'config:field.storage.node.field_author'
         - 'config:field.storage.node.field_keywords'
         - 'config:field.storage.node.field_lead'
