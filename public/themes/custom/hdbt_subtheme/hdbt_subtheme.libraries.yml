@@ -3,6 +3,8 @@ global-styling:
   css:
     theme:
       dist/css/styles.min.css: { minified: true }
+  dependencies:
+    - hdbt/global-styling
 
 search-toggle:
   version: HELFI_DEPLOYMENT_IDENTIFIER
