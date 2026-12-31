@@ -3,8 +3,8 @@
     // Load Matomo only if statistics cookies are allowed.
     if (Drupal.cookieConsent.getConsentStatus(['statistics'])) {
       // Matomo Tag Manager
-      /** biome-ignore lint/suspicious/noAssignInExpressions: @todo UHF-12501 */
-      const _paq = (window._paq = window._paq || []);
+      window._paq = window._paq || [];
+      const _paq = window._paq;
       _paq.push(['setDomains', ['*.kaupunkitieto.hel.fi', '*.kaupunkitieto.hel.fi']]);
       _paq.push(['trackPageView']);
       _paq.push(['enableLinkTracking']);
